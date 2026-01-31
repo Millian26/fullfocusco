@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incorporate Your US Business | Firstbase Partner</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        
+        /* Direct Response Brand Colors */
+        :root {
+            --cta-orange: #FF5C00;
+            --cta-hover: #E65200;
+            --trust-navy: #0F172A;
+            --highlight-yellow: #FEF08A;
+        }
+
+        .bg-cta { background-color: var(--cta-orange); }
+        .text-cta { color: var(--cta-orange); }
+        .hover-bg-cta:hover { background-color: var(--cta-hover); }
+        .bg-navy { background-color: var(--trust-navy); }
+        
+        .btn-shadow {
+            box-shadow: 0 10px 15px -3px rgba(255, 92, 0, 0.4), 0 4px 6px -2px rgba(255, 92, 0, 0.1);
+        }
+        
+        .trust-badge {
+            background: linear-gradient(90deg, #FEF08A 0%, #FDE047 100%);
+        }
+
+        /* Subtle Animation for Hero */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in { animation: fadeIn 0.8s ease-out forwards; }
+    </style>
+</head>
+<body class="text-slate-900 bg-white selection:bg-orange-100">
+    
+    <!-- Urgent Top Notification -->
+    <div class="bg-navy text-white text-center py-2.5 text-xs sm:text-sm font-bold tracking-widest uppercase">
+        ⚡ Limited Time: Access $200k+ in Startup Rewards Upon Formation
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-navy rounded-lg flex items-center justify-center text-white font-black text-xl shadow-inner">F</div>
+                    <span class="text-2xl font-black tracking-tighter text-navy uppercase hidden sm:block">Firstbase</span>
+                </div>
+                <div class="flex items-center space-x-6">
+                    <a href="#benefits" class="hidden md:block text-sm font-bold text-slate-500 hover:text-navy uppercase tracking-wider transition">How it Works</a>
+                    <a href="https://get.firstbase.io/Fullf" class="bg-cta text-white px-7 py-3.5 rounded-md font-black text-sm uppercase tracking-widest hover-bg-cta transition transform active:scale-95 btn-shadow">
+                        Start Formation
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-16 pb-24 lg:pt-24 lg:pb-32 overflow-hidden bg-[radial-gradient(#e5e7eb_1px,transparent_1px)] [background-size:16px_16px]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 animate-fade-in">
+            <div class="text-center max-w-4xl mx-auto">
+                <span class="inline-block trust-badge text-navy px-5 py-1.5 rounded-full text-xs font-black uppercase mb-8 shadow-sm tracking-widest">
+                    Verified Partner Link
+                </span>
+                <h1 class="text-5xl md:text-8xl font-black text-navy mb-8 leading-[1.05] tracking-tight">
+                    Start Your US <br class="hidden md:block"> Business <span class="text-cta">Today.</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-slate-600 mb-12 leading-relaxed font-medium max-w-2xl mx-auto">
+                    The fastest way for global founders to incorporate an LLC or C-Corp, get an EIN, and open a US business bank account.
+                </p>
+                
+                <div class="flex flex-col items-center gap-6">
+                    <a href="https://get.firstbase.io/Fullf" class="w-full sm:w-auto px-16 py-7 bg-cta text-white rounded-xl font-black text-2xl md:text-3xl btn-shadow hover-bg-cta transition transform hover:scale-105 active:scale-95 text-center uppercase tracking-tighter">
+                        Incorporate Now — $0 Agent Fee →
+                    </a>
+                    <div class="flex flex-wrap justify-center gap-6 text-slate-500 font-bold text-sm uppercase tracking-wide">
+                        <span class="flex items-center"><svg class="w-5 h-5 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>No US SSN Required</span>
+                        <span class="flex items-center"><svg class="w-5 h-5 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>100% Online Process</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <div class="border-t border-b border-slate-100 py-10 bg-slate-50/30">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-wrap justify-center items-center gap-10 md:gap-20 opacity-30 grayscale contrast-125">
+                <span class="font-black text-2xl italic tracking-tighter">Y Combinator</span>
+                <span class="font-black text-2xl tracking-tighter">Techstars</span>
+                <span class="font-black text-2xl tracking-tighter">VentureBeat</span>
+                <span class="font-black text-3xl tracking-tighter underline decoration-4">FORBES</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features / Benefits -->
+    <section id="benefits" class="py-24 bg-navy text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-black mb-10 leading-[1.1]">The Complete <span class="text-cta">"Business-in-a-Box"</span> for Global Entrepreneurs.</h2>
+                    <div class="space-y-8">
+                        <div class="flex items-start bg-white/5 p-6 rounded-2xl border border-white/10 hover:bg-white/10 transition">
+                            <div class="bg-cta p-3 rounded-lg shadow-lg">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3"><path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                            </div>
+                            <div class="ml-6">
+                                <h4 class="font-black text-xl mb-1">Delaware or Wyoming Incorporation</h4>
+                                <p class="text-slate-400 text-lg leading-snug">All filing fees, state interactions, and legal paperwork handled for you.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start bg-white/5 p-6 rounded-2xl border border-white/10 hover:bg-white/10 transition">
+                            <div class="bg-cta p-3 rounded-lg shadow-lg">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <div class="ml-6">
+                                <h4 class="font-black text-xl mb-1">IRS Tax ID (EIN)</h4>
+                                <p class="text-slate-400 text-lg leading-snug">We secure your EIN directly from the IRS, enabling US tax compliance.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start bg-white/5 p-6 rounded-2xl border border-white/10 hover:bg-white/10 transition">
+                            <div class="bg-cta p-3 rounded-lg shadow-lg">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3"><path d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path></svg>
+                            </div>
+                            <div class="ml-6">
+                                <h4 class="font-black text-xl mb-1">Business Banking & Payments</h4>
+                                <p class="text-slate-400 text-lg leading-snug">Guaranteed applications to top-tier US banks like Mercury and Brex.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-1 rounded-3xl shadow-2xl">
+                    <div class="bg-slate-50 border-2 border-dashed border-slate-200 rounded-3xl p-10 text-center">
+                        <h3 class="text-navy text-2xl font-black mb-6 uppercase tracking-tight">Access Your Rewards Dashboard</h3>
+                        <p class="text-slate-600 mb-10 font-medium">Instantly unlock over $200,000 in startup perks including AWS, Stripe, and Google Cloud credits.</p>
+                        <div class="space-y-4">
+                            <a href="https://get.firstbase.io/Fullf" class="block w-full py-5 bg-cta text-white font-black text-xl rounded-xl hover-bg-cta transition shadow-lg tracking-tight uppercase">
+                                Claim My Business Name
+                            </a>
+                            <p class="text-[10px] text-slate-400 font-bold uppercase tracking-widest">Takes less than 5 minutes to apply</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Simple FAQ / Proof -->
+    <section class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-black text-navy mb-16 uppercase tracking-tighter underline decoration-cta decoration-8 underline-offset-8">Common Questions</h2>
+            <div class="grid md:grid-cols-2 gap-10 text-left">
+                <div class="p-8 border border-slate-100 rounded-2xl hover:shadow-xl transition">
+                    <h4 class="font-black text-navy text-lg mb-3">Is this legal for non-US residents?</h4>
+                    <p class="text-slate-600 font-medium leading-relaxed">Yes. Thousands of founders from over 100 countries use Firstbase to legally own and operate US entities remotely.</p>
+                </div>
+                <div class="p-8 border border-slate-100 rounded-2xl hover:shadow-xl transition">
+                    <h4 class="font-black text-navy text-lg mb-3">Do I need a US address?</h4>
+                    <p class="text-slate-600 font-medium leading-relaxed">No. We provide a virtual business address and registered agent service as part of the formation package.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final High-Impact CTA -->
+    <section class="py-24 bg-cta relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 text-center relative z-10">
+            <h2 class="text-5xl md:text-7xl font-black text-white mb-8 tracking-tighter uppercase leading-none">Stop waiting. <br>Start Building.</h2>
+            <p class="text-xl md:text-2xl text-white/90 mb-12 font-bold uppercase tracking-wide">The global economy is waiting for your company.</p>
+            <a href="https://get.firstbase.io/Fullf" class="inline-block px-20 py-8 bg-navy text-white rounded-2xl font-black text-3xl shadow-2xl hover:bg-slate-800 transition transform hover:scale-105 active:scale-95 uppercase tracking-tighter">
+                Get Started with Firstbase →
+            </a>
+        </div>
+        <!-- Decorative bg -->
+        <div class="absolute top-0 left-0 w-full h-full opacity-5 pointer-events-none">
+            <svg width="100%" height="100%"><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="1"/></pattern><rect width="100%" height="100%" fill="url(#grid)" /></svg>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy text-white pt-20 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center border-b border-white/10 pb-12 mb-12">
+                <div class="mb-8 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 bg-cta rounded flex items-center justify-center text-white font-black text-sm">F</div>
+                        <span class="text-2xl font-black tracking-tighter uppercase">Firstbase Partner</span>
+                    </div>
+                    <p class="text-slate-400 max-w-sm font-medium">The world's easiest platform to launch a US-based startup from anywhere on Earth.</p>
+                </div>
+                <div class="grid grid-cols-2 gap-12">
+                    <div>
+                        <p class="text-xs font-black text-slate-500 uppercase tracking-widest mb-4">Company</p>
+                        <ul class="space-y-2 font-bold text-sm">
+                            <li><a href="https://get.firstbase.io/Fullf" class="text-slate-300 hover:text-cta">Incorporate</a></li>
+                            <li><a href="#benefits" class="text-slate-300 hover:text-cta">Services</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <p class="text-xs font-black text-slate-500 uppercase tracking-widest mb-4">Support</p>
+                        <ul class="space-y-2 font-bold text-sm">
+                            <li><a href="https://get.firstbase.io/Fullf" class="text-slate-300 hover:text-cta">Help Center</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <p class="text-slate-500 text-[10px] uppercase font-black tracking-[0.2em] mb-6">© 2024 Partner Program. Powered by Firstbase.io</p>
+                <div class="max-w-3xl mx-auto p-6 bg-white/5 rounded-xl">
+                    <p class="text-slate-400 text-xs italic leading-relaxed">
+                        <strong>Affiliate Disclosure:</strong> This website is an independent affiliate partner of Firstbase.io. We may receive compensation when you click on our links and make a purchase. This does not impact the cost of the service to you and helps us continue to provide free entrepreneurial resources.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
